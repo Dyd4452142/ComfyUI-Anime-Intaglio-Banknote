@@ -1,4 +1,4 @@
-"""Standalone Anime Intaglio Banknote Engraving & Layout Engine (v2.1 GPU + 5 Cultural Layouts + Print Channels + 3D Foil Video · MIT).
+"""Standalone Anime Intaglio Banknote Engraving & Layout Engine (v1.0.0 · GPU + 5 Cultural Layouts + Print Channels + 3D Foil Video · MIT).
 
 100% self-contained single-file engine (supports PyTorch CUDA GPU acceleration AND 0-VRAM pure CPU mode!).
 Synthesizes museum-grade fictional anime commemorative art banknotes in 5 distinct cultural layouts:
@@ -8,12 +8,12 @@ Synthesizes museum-grade fictional anime commemorative art banknotes in 5 distin
   - cyber_foil       : Futuristic Polymer Security Credential (Titanium Polymer + UV Fibers + Optical Matrix Foil)
   - art_deco_1920s   : 1920s Gilded Art Deco Security (Stepped Skyscraper Gold Frame + Sunburst Fan Crown + Chevron Rag)
 
-  Core Algorithms & v2.1 Features:
+  Core Algorithms & v1.0.0 Features:
     1. Ostromoukhov (SIGGRAPH 1999) — Continuous complex-phase width modulation + centered 1/2-phase insertion
     2. Knoppel & Crane (SIGGRAPH 2015) — Multigrid CUDA Red-Black Gauss-Seidel (or CPU SciPy LU) + complex squaring
     3. Hertzmann & Zorin (SIGGRAPH 2000) — Sculptural normal clustering + connected-component island removal
     4. Zander (Eurographics 2004) — Analytic Euclidean SDF anti-aliasing + organic hand-wrist phase tremor
-    5. v2.1 Dual-Plate 7-Ink Intaglio + Physical Print Production Channels (Spot-Foil Mask + Intaglio Emboss Heightmap)
+    5. Dual-Plate 7-Ink Intaglio + Physical Print Production Channels (Spot-Foil Mask + Intaglio Emboss Heightmap)
        + GPU 3D Tilting Holographic Foil Sweep Animator (MP4 / GIF / ComfyUI IMAGE batch)!
 
 Disclaimer:
@@ -48,6 +48,8 @@ except Exception:
     torch = None  # type: ignore
     F_nn = None  # type: ignore
     _HAS_TORCH = False
+
+__version__ = "1.0.0"
 
 LAYOUT_STYLES = ("classic_museum", "gothic_cathedral", "eastern_scroll", "cyber_foil", "art_deco_1920s")
 FOIL_MOTIFS = (
@@ -936,7 +938,7 @@ def render_museum_intaglio_v56(
                 fg_s_t = torch.from_numpy(fg_soft).to("cuda")
                 ink_hatch = torch.clamp(ink_fg_t * fg_s_t + ink_bg_t * (1.0 - fg_s_t), 0.0, 1.0).cpu().numpy()
         except Exception as cuda_exc:
-            print(f"  [Intaglio v2.1] CUDA path caught ({type(cuda_exc).__name__}: {cuda_exc}); gracefully falling back to 0-VRAM CPU!", flush=True)
+            print(f"  [Intaglio v1.0.0] CUDA path caught ({type(cuda_exc).__name__}: {cuda_exc}); gracefully falling back to 0-VRAM CPU!", flush=True)
             use_dev = "cpu"
             ink_hatch = None
         finally:
@@ -996,7 +998,7 @@ def render_museum_intaglio_v56(
     contour_rgb = (MUSEUM_INKS["espresso"] * (1.0 - is_vivid[..., None] * 0.52) + pen_rgb * (is_vivid[..., None] * 0.52)).astype(np.float32)
     c_ratio = np.clip((la_layer - ink_hatch * 0.48) / (final_alpha + 1e-4), 0.0, 1.0)
     final_rgb = pen_rgb * (1.0 - c_ratio[..., None]) + contour_rgb * c_ratio[..., None]
-    print(f"  [Intaglio v2.1 | {use_dev.upper()}] {src_label} ({w}x{h}) | faces={len(face_boxes)}", flush=True)
+    print(f"  [Intaglio v1.0.0 | {use_dev.upper()}] {src_label} ({w}x{h}) | faces={len(face_boxes)}", flush=True)
     return litho_alpha, litho_rgb, final_alpha, final_rgb, fg_mask
 
 
@@ -1304,7 +1306,7 @@ def _resize_vig_to_canvas(vig: tuple, target_wh: tuple[int, int]) -> tuple[np.nd
 
 
 # ==============================================================================
-# 5B. Multi-Cultural Substrates & Ornamental Primitives (v2.0)
+# 5B. Multi-Cultural Substrates & Ornamental Primitives
 #     - gothic_cathedral : Pointed Ogive Arch + 12-Fold Rose Window + Twin Pilasters
 #     - eastern_scroll   : 24K Gold-Flecked Xuan Paper + Ming Key-Fret + Vertical CJK + Vermilion Seal
 #     - cyber_foil       : Cool Titanium Polymer + UV Fluorescent Fibers + Optical Matrix Foil
@@ -2070,7 +2072,7 @@ def build_print_channels(
     layout: str,
     theme: dict[str, Any],
 ) -> tuple[Image.Image, Image.Image]:
-    """Generate physical print-production spot plates (v2.1):
+    """Generate physical print-production spot plates:
       1. foil_mask_L     : Spot hot-stamp foil / holographic security mask (white = metallic/foil region)
       2. emboss_height_L : Intaglio raised-ink & blind-emboss relief heightmap (white = highest ridge)
     Suitable both for physical specialty-paper print shops AND driving the 3D holographic preview shader!"""
@@ -2424,7 +2426,7 @@ def render_animated_foil_preview(
             frames_out = _run_torch_loop(use_dev)
         except Exception as exc:
             if use_dev == "cuda":
-                print(f"  [FoilAnim v2.1] CUDA preview caught ({exc}); retrying cleanly on CPU!", flush=True)
+                print(f"  [FoilAnim v1.0.0] CUDA preview caught ({exc}); retrying cleanly on CPU!", flush=True)
                 try:
                     torch.cuda.empty_cache()
                 except Exception:
@@ -2617,7 +2619,7 @@ def _increment_serial(serial: str) -> str:
 # ==============================================================================
 
 def main() -> None:
-    ap = argparse.ArgumentParser(description="Anime Intaglio Banknote Engraving & Layout Engine (v2.0 GPU + Multi-Layout Open-Source)")
+    ap = argparse.ArgumentParser(description="Anime Intaglio Banknote Engraving & Layout Engine (v1.0.0 · GPU + 5 Cultural Layouts)")
     ap.add_argument("--scene-dir", type=str, help="Folder containing 01_ref_plate.png, 02_fg_mask.png, 03_depth_v2l.png, 04_lineart.png")
     ap.add_argument("--plate", type=str, help="Path to reference illustration PNG/JPG")
     ap.add_argument("--mask", type=str, help="Path to BiRefNet foreground mask PNG")

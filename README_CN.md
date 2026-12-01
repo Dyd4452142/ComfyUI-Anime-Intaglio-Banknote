@@ -8,7 +8,7 @@
 
 ---
 
-## 核心亮点（v2.1）
+## 核心亮点（v1.0.0）
 
 1. **3 枚即装即用的 ComfyUI 原生节点**（零额外 pip 依赖，直接 `git clone` 进 `custom_nodes/` 重启即用）：
    - `IntaglioBanknoteTheme`：内置 8 套原创主题配色、**5 大文化版式**、13 枚矢量防伪箔纹与自定义中英文标题/冠字号；
@@ -24,7 +24,7 @@
 
 ![单图流端到端实证](examples/live_e2e_pipeline_proof.jpg)
 
-> 完整高清 25fps 动图与 30fps 视频见 [v2.1.0 Release 附件](https://github.com/Dyd4452142/ComfyUI-Anime-Intaglio-Banknote/releases/tag/v2.1.0)：[竖版 25fps 高清 GIF](https://github.com/Dyd4452142/ComfyUI-Anime-Intaglio-Banknote/releases/download/v2.1.0/artdeco_vertical_3d_foil_25fps.gif) · [横版 25fps 高清 GIF](https://github.com/Dyd4452142/ComfyUI-Anime-Intaglio-Banknote/releases/download/v2.1.0/artdeco_horizontal_3d_foil_25fps.gif) · [竖版 30fps MP4](https://github.com/Dyd4452142/ComfyUI-Anime-Intaglio-Banknote/releases/download/v2.1.0/artdeco_vertical_3d_foil_30fps.mp4)
+> 完整高清 25fps 动图与 30fps 视频见 [v1.0.0 Release 附件](https://github.com/Dyd4452142/ComfyUI-Anime-Intaglio-Banknote/releases/tag/v1.0.0)：[竖版 25fps 高清 GIF](https://github.com/Dyd4452142/ComfyUI-Anime-Intaglio-Banknote/releases/download/v1.0.0/artdeco_vertical_3d_foil_25fps.gif) · [横版 25fps 高清 GIF](https://github.com/Dyd4452142/ComfyUI-Anime-Intaglio-Banknote/releases/download/v1.0.0/artdeco_horizontal_3d_foil_25fps.gif) · [竖版 30fps MP4](https://github.com/Dyd4452142/ComfyUI-Anime-Intaglio-Banknote/releases/download/v1.0.0/artdeco_vertical_3d_foil_30fps.mp4)
 
 ![3D 全息扫光关键帧分镜](examples/3d_foil_video_storyboard.jpg)
 
@@ -60,4 +60,5 @@ python banknote_intaglio_engine.py \
 ## 合规与开源声明
 - **纯虚构艺术收藏品**：本项目仅用于创作**纯虚构二次元/原创收藏艺术纪念券**（默认印有 `NON-CIRCULATING · COLLECTOR ART EDITION`），严禁仿冒真实央行名称、国徽、法定货币符号或现实流通货币版面。
 - **非商业演示声明**：`examples/` 中出现的同人示例角色仅用于非商业艺术排版效果展示，与对应版权方无任何官方关联。
+- - **版本规范**：遵循 [语义化版本（SemVer）](https://semver.org/lang/zh-CN/)（`1.0.x` 修复补丁 / `1.x.0` 新增版式与特性 / `2.0.0` 破坏性接口变更），详见 [CHANGELOG.md](CHANGELOG.md)。
 - 代码采用 [MIT 协议](LICENSE)开源，内置字体采用 [SIL OFL 1.1](assets/fonts/FONTS_LICENSE_OFL.txt) 开源协议，欢迎 PR 贡献新版式与矢量徽章（详见 [CONTRIBUTING.md](CONTRIBUTING.md)）。

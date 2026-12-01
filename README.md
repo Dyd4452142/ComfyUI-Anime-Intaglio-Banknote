@@ -18,7 +18,7 @@ Because diffusion only paints the character illustration it excels at — while 
 
 ---
 
-## Highlights (v2.1)
+## Highlights (v1.0.0)
 
 1. **3 Plug-and-Play ComfyUI Nodes** (zero extra pip packages beyond standard ComfyUI):
    - `IntaglioBanknoteTheme`: Choose from 8 built-in themes, **5 cultural layouts**, 13 vector security medallions, and custom titles/serials.
@@ -40,7 +40,7 @@ Because diffusion only paints the character illustration it excels at — while 
 ![Live End-to-End Pipeline Proof](examples/live_e2e_pipeline_proof.jpg)
 
 ### 3D Tilting Holographic Foil & Emboss Relief Sweep (30fps MP4 / 25fps GIF)
-> Watch the full HD animated previews attached to the [v2.1.0 Release](https://github.com/Dyd4452142/ComfyUI-Anime-Intaglio-Banknote/releases/tag/v2.1.0): [Vertical 25fps HD GIF](https://github.com/Dyd4452142/ComfyUI-Anime-Intaglio-Banknote/releases/download/v2.1.0/artdeco_vertical_3d_foil_25fps.gif) · [Horizontal 25fps HD GIF](https://github.com/Dyd4452142/ComfyUI-Anime-Intaglio-Banknote/releases/download/v2.1.0/artdeco_horizontal_3d_foil_25fps.gif) · [30fps MP4](https://github.com/Dyd4452142/ComfyUI-Anime-Intaglio-Banknote/releases/download/v2.1.0/artdeco_vertical_3d_foil_30fps.mp4)
+> Watch the full HD animated previews attached to the [v1.0.0 Release](https://github.com/Dyd4452142/ComfyUI-Anime-Intaglio-Banknote/releases/tag/v1.0.0): [Vertical 25fps HD GIF](https://github.com/Dyd4452142/ComfyUI-Anime-Intaglio-Banknote/releases/download/v1.0.0/artdeco_vertical_3d_foil_25fps.gif) · [Horizontal 25fps HD GIF](https://github.com/Dyd4452142/ComfyUI-Anime-Intaglio-Banknote/releases/download/v1.0.0/artdeco_horizontal_3d_foil_25fps.gif) · [30fps MP4](https://github.com/Dyd4452142/ComfyUI-Anime-Intaglio-Banknote/releases/download/v1.0.0/artdeco_vertical_3d_foil_30fps.mp4)
 
 ![3D Holographic Foil Video Storyboard](examples/3d_foil_video_storyboard.jpg)
 
@@ -92,5 +92,7 @@ python banknote_intaglio_engine.py \
 - **Strictly Fictional Collector Art**: This software is solely for creating **fictional anime / original commemorative art prints** (`NON-CIRCULATING · COLLECTOR ART EDITION`). **Do not** impersonate real central banks, national emblems, legal tender symbols, or circulating currency layouts.
 - **Non-Commercial Showcase Disclaimer**: Any fan-art characters appearing in `examples/` are shown purely as non-commercial artistic layout demonstrations and have no official affiliation with any respective rights holders.
 - **Open-Source Licenses**: Code is released under the [MIT License](LICENSE). Bundled fonts (`BodoniModa`, `Cinzel`, `GentiumBookPlus`, `KaiseiTokumin`) are licensed under [SIL OFL 1.1](assets/fonts/FONTS_LICENSE_OFL.txt).
+
+- **Versioning**: Follows [Semantic Versioning (SemVer)](https://semver.org/) — see [CHANGELOG.md](CHANGELOG.md) for release history (`MAJOR.MINOR.PATCH`).
 
 Contributions, new cultural templates, and custom vector foil emblems are warmly welcome — see [CONTRIBUTING.md](CONTRIBUTING.md)!

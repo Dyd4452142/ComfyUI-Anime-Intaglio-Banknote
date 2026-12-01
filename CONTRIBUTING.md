@@ -9,7 +9,7 @@ Thank you for your interest in improving **ComfyUI-Anime-Intaglio-Banknote** (MI
 2. **Custom Vector Foil Security Emblems (~10 lines of code!)**:
    - Search `# --- Community Extension Hook` inside `_draw_foil_motif()` in `banknote_intaglio_engine.py` to add your own geometric seals, crests, flowers, or symbols.
 3. **CMYK / Vector Pre-Press Exporter**:
-   - Build on top of v2.1's `foil_mask` and `emboss_heightmap` to output CMYK ICC + PDF/SVG spot plates for real cotton-rag specialty printers.
+   - Build on top of `foil_mask` and `emboss_heightmap` to output CMYK ICC + PDF/SVG spot plates for real cotton-rag specialty printers.
 4. **Original Theme JSON Presets**:
    - Drop a new neutral/original theme JSON into `configs/` — `IntaglioBanknoteTheme` picks it up automatically!
 

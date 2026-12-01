@@ -1,4 +1,4 @@
-"""ComfyUI Custom Nodes for 7-Ink Dual-Plate Anime Intaglio Banknotes (v2.1 · GPU + 5 Cultural Layouts + Print Channels + 3D Foil Video).
+"""ComfyUI Custom Nodes for 7-Ink Dual-Plate Anime Intaglio Banknotes (v1.0.0 · GPU + 5 Cultural Layouts + Print Channels + 3D Foil Video).
 
 Drag-and-drop nodes:
   1. IntaglioBanknoteTheme       — Pick 1 of 8 built-in themes, 5 cultural layouts, 11 gold-foil medallions & custom titles
@@ -202,7 +202,7 @@ class IntaglioBanknoteTheme:
 
 
 class IntaglioBanknoteComposer:
-    """Hardened GPU-accelerated 7-Ink Dual-Plate Anime Intaglio Banknote Composer (v2.1 · 5 Layouts + Print Spot Channels)."""
+    """Hardened GPU-accelerated 7-Ink Dual-Plate Anime Intaglio Banknote Composer (v1.0.0 · 5 Layouts + Print Spot Channels)."""
 
     @classmethod
     def INPUT_TYPES(cls) -> dict[str, Any]:

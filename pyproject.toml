@@ -1,7 +1,7 @@
 [project]
 name = "comfyui-anime-intaglio-banknote"
 description = "GPU-accelerated 7-ink dual-plate anime intaglio commemorative banknote nodes for ComfyUI (5 cultural layouts, physical spot-foil & emboss print plates, and 3D tilting holographic sweep video)."
-version = "2.1.0"
+version = "1.0.0"
 license = { text = "MIT" }
 dependencies = ["numpy", "opencv-python", "scipy", "pillow"]
 
