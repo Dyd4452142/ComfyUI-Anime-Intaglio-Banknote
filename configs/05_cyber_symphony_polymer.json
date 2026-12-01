@@ -1,0 +1,112 @@
+{
+  "name": "cyber_symphony_polymer",
+  "guilloche_a": [
+    0.1,
+    0.58,
+    0.72
+  ],
+  "guilloche_b": [
+    0.74,
+    0.22,
+    0.56
+  ],
+  "foil_stops": [
+    [
+      0.0,
+      [
+        16,
+        188,
+        206
+      ]
+    ],
+    [
+      0.33,
+      [
+        58,
+        72,
+        186
+      ]
+    ],
+    [
+      0.66,
+      [
+        204,
+        38,
+        146
+      ]
+    ],
+    [
+      1.0,
+      [
+        218,
+        174,
+        46
+      ]
+    ]
+  ],
+  "foil_motifs": [
+    "lyre_note",
+    "hex_knot"
+  ],
+  "foil_micro": "POLYMER SECURITY CREDENTIAL  ·  OPTICAL DIFFRACTION  ·  NON-CIRCULATING",
+  "trim_colors": [
+    [
+      16,
+      182,
+      202
+    ],
+    [
+      206,
+      42,
+      146
+    ],
+    [
+      42,
+      62,
+      168
+    ]
+  ],
+  "trim_micro": "FUTURE POLYMER COMMEMORATIVE NOTE  ·  NON-CIRCULATING",
+  "num_top_fill": [
+    14,
+    128,
+    148
+  ],
+  "num_top_out": [
+    10,
+    32,
+    54
+  ],
+  "num_bot_fill": [
+    186,
+    38,
+    132
+  ],
+  "num_bot_out": [
+    24,
+    18,
+    48
+  ],
+  "denomination": "100",
+  "year": "2027",
+  "title_1": "SOUND POLYMER",
+  "title_2": "SYMPHONY DOME · 01",
+  "sub_v": "TITANIUM POLYMER · UV SECURITY EDITION",
+  "sub_h1": "WINTER SYMPHONY DOME · HOLOGRAPHIC EDITION",
+  "sub_h2": "NON-CIRCULATING COLLECTOR SOUVENIR NOTE",
+  "cjk_title": "蒼響交響 · 未來高分子券",
+  "cjk_title_v": "蒼響交響 · 未來高分子券",
+  "cjk_title_h": "蒼響交響 · 未來歌劇院",
+  "cjk_short": "蒼響高分子券",
+  "bot_en": "SOUND POLYMER · COLLECTOR EDITION",
+  "press": "POLYMER PRESS",
+  "seal_rgba": [
+    22,
+    154,
+    174,
+    215
+  ],
+  "seed_v": 51,
+  "seed_h": 52,
+  "desk_seed": 205
+}

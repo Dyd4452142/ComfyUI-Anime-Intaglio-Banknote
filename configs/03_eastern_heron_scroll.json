@@ -1,0 +1,112 @@
+{
+  "name": "eastern_heron_scroll",
+  "guilloche_a": [
+    0.74,
+    0.54,
+    0.24
+  ],
+  "guilloche_b": [
+    0.22,
+    0.48,
+    0.46
+  ],
+  "foil_stops": [
+    [
+      0.0,
+      [
+        176,
+        30,
+        44
+      ]
+    ],
+    [
+      0.34,
+      [
+        186,
+        138,
+        48
+      ]
+    ],
+    [
+      0.68,
+      [
+        26,
+        78,
+        118
+      ]
+    ],
+    [
+      1.0,
+      [
+        24,
+        110,
+        92
+      ]
+    ]
+  ],
+  "foil_motifs": [
+    "seigaiha",
+    "sakura"
+  ],
+  "foil_micro": "EASTERN HERITAGE SCROLL  ·  FINE WOODBLOCK INTAGLIO  ·  NON-CIRCULATING",
+  "trim_colors": [
+    [
+      174,
+      38,
+      42
+    ],
+    [
+      208,
+      158,
+      76
+    ],
+    [
+      26,
+      94,
+      96
+    ]
+  ],
+  "trim_micro": "EASTERN HERITAGE COMMEMORATIVE SCROLL  ·  NON-CIRCULATING",
+  "num_top_fill": [
+    158,
+    26,
+    38
+  ],
+  "num_top_out": [
+    64,
+    12,
+    18
+  ],
+  "num_bot_fill": [
+    146,
+    92,
+    28
+  ],
+  "num_bot_out": [
+    60,
+    38,
+    12
+  ],
+  "denomination": "100",
+  "year": "2027",
+  "title_1": "HERON PAVILION",
+  "title_2": "EASTERN SCROLL RESERVE",
+  "sub_v": "GOLD-FLECKED XUAN SCROLL · NON-CIRCULATING",
+  "sub_h1": "WHITE HERON FORTRESS · COASTAL PINE PROMENADE",
+  "sub_h2": "NON-CIRCULATING COLLECTOR SOUVENIR NOTE",
+  "cjk_title": "白鷺名城 · 古卷紀念券",
+  "cjk_title_v": "白鷺名城 · 古卷紀念券",
+  "cjk_title_h": "白鷺名城 · 東方灑金古卷",
+  "cjk_short": "白鷺藝印",
+  "bot_en": "EASTERN SCROLL · COLLECTOR ART PRINT",
+  "press": "XUAN ART PRESS",
+  "seal_rgba": [
+    174,
+    38,
+    34,
+    220
+  ],
+  "seed_v": 31,
+  "seed_h": 32,
+  "desk_seed": 203
+}

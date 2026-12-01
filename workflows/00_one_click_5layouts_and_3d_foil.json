@@ -1,0 +1,703 @@
+{
+  "last_node_id": 14,
+  "last_link_id": 17,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "Note",
+      "pos": [
+        20,
+        -230
+      ],
+      "size": [
+        1960,
+        185
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "Anime Intaglio Banknote v2.1 — One-Click 5 Cultural Layouts + Print Spot Plates + 3D Foil Video",
+      "properties": {
+        "text": ""
+      },
+      "widgets_values": [
+        "How to use:\n  1. Load any 2D anime/character illustration in Node 2 (or wire directly from your own VAEDecode! Supports batch_size > 1).\n  2. Pick 1 of 8 built-in themes & 5 cultural layouts in Node 6 (classic_museum / eastern_scroll / gothic_cathedral / cyber_foil / art_deco_1920s).\n  3. Click Queue! Node 7 runs PyTorch CUDA GPU engraving (<250MB VRAM, auto CPU fallback) and outputs: flat twin serial notes + walnut desk + 1:1 audit + Spot Foil Mask + Emboss Heightmap.\n  4. Node 11 renders a seamless 3-second 3D tilting holographic foil video (960px 30fps MP4 + 25fps ffmpeg GIF).\n  5. 0-VRAM / minimal setup: simply disconnect the 3 wires from Nodes 3/4/5 (or load workflows/03_zero_vram_single_image_minimal.json)."
+      ],
+      "color": "#233",
+      "bgcolor": "#2a3842"
+    },
+    {
+      "id": 2,
+      "type": "LoadImage",
+      "pos": [
+        20,
+        40
+      ],
+      "size": [
+        330,
+        340
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "slot_index": 0
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": null,
+          "slot_index": 1
+        }
+      ],
+      "title": "1. 载入任意 2D 底图 (或从 VAEDecode 拉线)",
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
+      "widgets_values": [
+        "example.png",
+        "image"
+      ]
+    },
+    {
+      "id": 3,
+      "type": "BiRefNetRMBG",
+      "pos": [
+        410,
+        40
+      ],
+      "size": [
+        320,
+        260
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": null,
+          "slot_index": 0
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": [
+            5
+          ],
+          "slot_index": 1
+        }
+      ],
+      "title": "2A. 前景精准抠图 (不接则自动兜底)",
+      "properties": {
+        "Node name for S&R": "BiRefNetRMBG"
+      },
+      "widgets_values": [
+        "BiRefNet-general",
+        1.0,
+        0,
+        0,
+        false,
+        false,
+        true,
+        "Alpha",
+        "#000000"
+      ]
+    },
+    {
+      "id": 4,
+      "type": "DepthAnythingV2Preprocessor",
+      "pos": [
+        410,
+        345
+      ],
+      "size": [
+        320,
+        95
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 2
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            6
+          ],
+          "slot_index": 0
+        }
+      ],
+      "title": "2B. 2.5D 深度 (8G卡改vits+1024)",
+      "properties": {
+        "Node name for S&R": "DepthAnythingV2Preprocessor"
+      },
+      "widgets_values": [
+        "depth_anything_v2_vitl.pth",
+        1280
+      ]
+    },
+    {
+      "id": 5,
+      "type": "LineArtPreprocessor",
+      "pos": [
+        410,
+        480
+      ],
+      "size": [
+        320,
+        95
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 3
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            7
+          ],
+          "slot_index": 0
+        }
+      ],
+      "title": "2C. 结构线稿抽层 (不接则自动兜底)",
+      "properties": {
+        "Node name for S&R": "LineArtPreprocessor"
+      },
+      "widgets_values": [
+        "disable",
+        1280
+      ]
+    },
+    {
+      "id": 6,
+      "type": "IntaglioBanknoteTheme",
+      "pos": [
+        410,
+        620
+      ],
+      "size": [
+        340,
+        340
+      ],
+      "flags": {},
+      "order": 5,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "theme",
+          "type": "BANKNOTE_THEME",
+          "links": [
+            8
+          ],
+          "slot_index": 0
+        }
+      ],
+      "title": "3. 凹印纪念钞 · 主题与五大版式配置",
+      "properties": {
+        "Node name for S&R": "IntaglioBanknoteTheme"
+      },
+      "widgets_values": [
+        "02_art_deco_1925",
+        "art_deco_1920s",
+        "from_preset",
+        "from_preset",
+        "DC192501",
+        "100",
+        "2027",
+        "COLLECTOR PRESS",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "id": 7,
+      "type": "IntaglioBanknoteComposer",
+      "pos": [
+        810,
+        120
+      ],
+      "size": [
+        400,
+        390
+      ],
+      "flags": {},
+      "order": 6,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 4
+        },
+        {
+          "name": "theme",
+          "type": "BANKNOTE_THEME",
+          "link": 8
+        },
+        {
+          "name": "fg_mask",
+          "type": "MASK",
+          "link": 5
+        },
+        {
+          "name": "depth_map",
+          "type": "IMAGE",
+          "link": 6
+        },
+        {
+          "name": "lineart",
+          "type": "IMAGE",
+          "link": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "note_serial_1",
+          "type": "IMAGE",
+          "links": [
+            9,
+            12
+          ],
+          "slot_index": 0
+        },
+        {
+          "name": "note_serial_2",
+          "type": "IMAGE",
+          "links": null,
+          "slot_index": 1
+        },
+        {
+          "name": "walnut_desk_pair",
+          "type": "IMAGE",
+          "links": [
+            10
+          ],
+          "slot_index": 2
+        },
+        {
+          "name": "audit_1to1",
+          "type": "IMAGE",
+          "links": [
+            11
+          ],
+          "slot_index": 3
+        },
+        {
+          "name": "foil_mask",
+          "type": "IMAGE",
+          "links": [
+            13,
+            15
+          ],
+          "slot_index": 4
+        },
+        {
+          "name": "emboss_heightmap",
+          "type": "IMAGE",
+          "links": [
+            14,
+            16
+          ],
+          "slot_index": 5
+        }
+      ],
+      "title": "4. 凹印纪念钞 · GPU极速七色凹印合成器",
+      "properties": {
+        "Node name for S&R": "IntaglioBanknoteComposer"
+      },
+      "widgets_values": [
+        "vertical",
+        "from_theme",
+        "auto",
+        "standard",
+        6.0,
+        true,
+        "",
+        201
+      ]
+    },
+    {
+      "id": 8,
+      "type": "SaveImage",
+      "pos": [
+        1280,
+        20
+      ],
+      "size": [
+        340,
+        300
+      ],
+      "flags": {},
+      "order": 7,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 9
+        }
+      ],
+      "outputs": [],
+      "title": "5A. 输出高清平铺纪念钞",
+      "properties": {},
+      "widgets_values": [
+        "banknote_flat"
+      ]
+    },
+    {
+      "id": 9,
+      "type": "SaveImage",
+      "pos": [
+        1280,
+        355
+      ],
+      "size": [
+        340,
+        300
+      ],
+      "flags": {},
+      "order": 8,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 10
+        }
+      ],
+      "outputs": [],
+      "title": "5B. 输出核桃木连号双钞实拍",
+      "properties": {},
+      "widgets_values": [
+        "banknote_walnut_desk"
+      ]
+    },
+    {
+      "id": 10,
+      "type": "SaveImage",
+      "pos": [
+        1280,
+        690
+      ],
+      "size": [
+        340,
+        250
+      ],
+      "flags": {},
+      "order": 9,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 11
+        }
+      ],
+      "outputs": [],
+      "title": "5C. 输出 1:1 原像素精检图",
+      "properties": {},
+      "widgets_values": [
+        "banknote_1to1_audit"
+      ]
+    },
+    {
+      "id": 11,
+      "type": "IntaglioAnimatedFoilPreview",
+      "pos": [
+        1680,
+        20
+      ],
+      "size": [
+        380,
+        380
+      ],
+      "flags": {},
+      "order": 10,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "note_image",
+          "type": "IMAGE",
+          "link": 12
+        },
+        {
+          "name": "foil_mask",
+          "type": "IMAGE",
+          "link": 13
+        },
+        {
+          "name": "emboss_heightmap",
+          "type": "IMAGE",
+          "link": 14
+        }
+      ],
+      "outputs": [
+        {
+          "name": "frames",
+          "type": "IMAGE",
+          "links": null,
+          "slot_index": 0
+        },
+        {
+          "name": "media_path",
+          "type": "STRING",
+          "links": null,
+          "slot_index": 1
+        }
+      ],
+      "title": "6. 3D倾角摇摆全息扫光视频 (自动导出MP4/GIF)",
+      "properties": {
+        "Node name for S&R": "IntaglioAnimatedFoilPreview"
+      },
+      "widgets_values": [
+        90,
+        30,
+        960,
+        15.0,
+        0.9,
+        0.62,
+        "dark_walnut",
+        "auto",
+        true,
+        true,
+        "banknote_3d_foil"
+      ]
+    },
+    {
+      "id": 12,
+      "type": "SaveImage",
+      "pos": [
+        1680,
+        440
+      ],
+      "size": [
+        340,
+        240
+      ],
+      "flags": {},
+      "order": 11,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 15
+        }
+      ],
+      "outputs": [],
+      "title": "5D. 印刷烫金专色通道 (Spot Foil)",
+      "properties": {},
+      "widgets_values": [
+        "banknote_spot_foil_mask"
+      ]
+    },
+    {
+      "id": 13,
+      "type": "SaveImage",
+      "pos": [
+        1680,
+        710
+      ],
+      "size": [
+        340,
+        240
+      ],
+      "flags": {},
+      "order": 12,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 16
+        }
+      ],
+      "outputs": [],
+      "title": "5E. 凹印击凸浮雕通道 (Emboss Map)",
+      "properties": {},
+      "widgets_values": [
+        "banknote_emboss_heightmap"
+      ]
+    }
+  ],
+  "links": [
+    [
+      1,
+      2,
+      0,
+      3,
+      0,
+      "IMAGE"
+    ],
+    [
+      2,
+      2,
+      0,
+      4,
+      0,
+      "IMAGE"
+    ],
+    [
+      3,
+      2,
+      0,
+      5,
+      0,
+      "IMAGE"
+    ],
+    [
+      4,
+      2,
+      0,
+      7,
+      0,
+      "IMAGE"
+    ],
+    [
+      5,
+      3,
+      1,
+      7,
+      2,
+      "MASK"
+    ],
+    [
+      6,
+      4,
+      0,
+      7,
+      3,
+      "IMAGE"
+    ],
+    [
+      7,
+      5,
+      0,
+      7,
+      4,
+      "IMAGE"
+    ],
+    [
+      8,
+      6,
+      0,
+      7,
+      1,
+      "BANKNOTE_THEME"
+    ],
+    [
+      9,
+      7,
+      0,
+      8,
+      0,
+      "IMAGE"
+    ],
+    [
+      10,
+      7,
+      2,
+      9,
+      0,
+      "IMAGE"
+    ],
+    [
+      11,
+      7,
+      3,
+      10,
+      0,
+      "IMAGE"
+    ],
+    [
+      12,
+      7,
+      0,
+      11,
+      0,
+      "IMAGE"
+    ],
+    [
+      13,
+      7,
+      4,
+      11,
+      1,
+      "IMAGE"
+    ],
+    [
+      14,
+      7,
+      5,
+      11,
+      2,
+      "IMAGE"
+    ],
+    [
+      15,
+      7,
+      4,
+      12,
+      0,
+      "IMAGE"
+    ],
+    [
+      16,
+      7,
+      5,
+      13,
+      0,
+      "IMAGE"
+    ]
+  ],
+  "groups": [],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.62,
+      "offset": [
+        0,
+        260
+      ]
+    }
+  },
+  "version": 0.4
+}

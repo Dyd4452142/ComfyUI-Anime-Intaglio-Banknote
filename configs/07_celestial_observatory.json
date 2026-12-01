@@ -1,0 +1,112 @@
+{
+  "name": "celestial_observatory",
+  "guilloche_a": [
+    0.56,
+    0.34,
+    0.68
+  ],
+  "guilloche_b": [
+    0.76,
+    0.44,
+    0.56
+  ],
+  "foil_stops": [
+    [
+      0.0,
+      [
+        168,
+        42,
+        112
+      ]
+    ],
+    [
+      0.35,
+      [
+        92,
+        42,
+        146
+      ]
+    ],
+    [
+      0.7,
+      [
+        34,
+        72,
+        158
+      ]
+    ],
+    [
+      1.0,
+      [
+        212,
+        158,
+        68
+      ]
+    ]
+  ],
+  "foil_motifs": [
+    "celestial_star",
+    "armillary"
+  ],
+  "foil_micro": "CELESTIAL OBSERVATORY  ·  ARMILLARY INTAGLIO  ·  NON-CIRCULATING",
+  "trim_colors": [
+    [
+      166,
+      44,
+      108
+    ],
+    [
+      198,
+      148,
+      72
+    ],
+    [
+      74,
+      38,
+      128
+    ]
+  ],
+  "trim_micro": "CELESTIAL ASTRONOMICAL ART NOTE  ·  NON-CIRCULATING",
+  "num_top_fill": [
+    128,
+    34,
+    102
+  ],
+  "num_top_out": [
+    46,
+    14,
+    48
+  ],
+  "num_bot_fill": [
+    158,
+    106,
+    36
+  ],
+  "num_bot_out": [
+    58,
+    38,
+    14
+  ],
+  "denomination": "100",
+  "year": "2027",
+  "title_1": "CELESTIAL DOME",
+  "title_2": "STARLIGHT OBSERVATORY",
+  "sub_v": "ASTRONOMICAL ENGRAVING · NON-CIRCULATING",
+  "sub_h1": "ARMILLARY SANCTUARY · NEBULA HORIZON",
+  "sub_h2": "NON-CIRCULATING COLLECTOR SOUVENIR NOTE",
+  "cjk_title": "星象穹頂 · 觀星紀念券",
+  "cjk_title_v": "星象穹頂 · 觀星紀念券",
+  "cjk_title_h": "星象穹頂 · 渾天儀殿堂",
+  "cjk_short": "星象觀測券",
+  "bot_en": "CELESTIAL DOME · COLLECTOR ART PRINT",
+  "press": "ASTRAL PRESS",
+  "seal_rgba": [
+    124,
+    68,
+    148,
+    208
+  ],
+  "seed_v": 71,
+  "seed_h": 72,
+  "desk_seed": 207
+}

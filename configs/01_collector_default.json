@@ -1,0 +1,112 @@
+{
+  "name": "collector_default",
+  "guilloche_a": [
+    0.76,
+    0.56,
+    0.26
+  ],
+  "guilloche_b": [
+    0.28,
+    0.54,
+    0.52
+  ],
+  "foil_stops": [
+    [
+      0.0,
+      [
+        182,
+        24,
+        52
+      ]
+    ],
+    [
+      0.3,
+      [
+        74,
+        28,
+        126
+      ]
+    ],
+    [
+      0.64,
+      [
+        20,
+        62,
+        138
+      ]
+    ],
+    [
+      1.0,
+      [
+        18,
+        114,
+        98
+      ]
+    ]
+  ],
+  "foil_motifs": [
+    "seigaiha",
+    "sakura"
+  ],
+  "foil_micro": "COLLECTOR ART NOTE  ·  INTAGLIO EDITION  ·  NON-CIRCULATING",
+  "trim_colors": [
+    [
+      176,
+      42,
+      46
+    ],
+    [
+      212,
+      160,
+      82
+    ],
+    [
+      24,
+      96,
+      98
+    ]
+  ],
+  "trim_micro": "COLLECTOR COMMEMORATIVE ART NOTE  ·  FINE INTAGLIO PRINT  ·  NON-CIRCULATING",
+  "num_top_fill": [
+    158,
+    22,
+    42
+  ],
+  "num_top_out": [
+    68,
+    10,
+    18
+  ],
+  "num_bot_fill": [
+    146,
+    94,
+    28
+  ],
+  "num_bot_out": [
+    64,
+    40,
+    12
+  ],
+  "denomination": "100",
+  "year": "2027",
+  "title_1": "COLLECTOR NOTE",
+  "title_2": "MUSEUM INTAGLIO EDITION",
+  "sub_v": "FINE ENGRAVING · NON-CIRCULATING ART PRINT",
+  "sub_h1": "PANORAMIC EDITION · FINE INTAGLIO ART PRINT",
+  "sub_h2": "NON-CIRCULATING COLLECTOR SOUVENIR NOTE",
+  "cjk_title": "二次元凹版芸術記念券",
+  "cjk_title_v": "二次元凹版芸術記念券",
+  "cjk_title_h": "二次元凹版芸術記念券 · 全景版",
+  "cjk_short": "凹版芸術記念券",
+  "bot_en": "COLLECTOR ART NOTE · NON-CIRCULATING",
+  "press": "COLLECTOR PRESS",
+  "seal_rgba": [
+    106,
+    132,
+    144,
+    198
+  ],
+  "seed_v": 81,
+  "seed_h": 82,
+  "desk_seed": 201
+}

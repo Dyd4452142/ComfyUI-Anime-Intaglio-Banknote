@@ -1,0 +1,338 @@
+{
+  "last_node_id": 7,
+  "last_link_id": 6,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "Note",
+      "pos": [
+        20,
+        -140
+      ],
+      "size": [
+        1120,
+        110
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "Zero-Dependency Minimal Workflow (Works on CPU or Any GPU — No BiRefNet/DepthV2 Needed!)",
+      "properties": {
+        "text": ""
+      },
+      "widgets_values": [
+        "Drop any 2D illustration into LoadImage -> click Queue! Built-in auto-layer fallback synthesizes foreground/depth/lineart automatically with 0 extra custom nodes."
+      ],
+      "color": "#233",
+      "bgcolor": "#2a3842"
+    },
+    {
+      "id": 2,
+      "type": "LoadImage",
+      "pos": [
+        20,
+        20
+      ],
+      "size": [
+        320,
+        340
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            1
+          ],
+          "slot_index": 0
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": null,
+          "slot_index": 1
+        }
+      ],
+      "title": "Load Any 2D Illustration",
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
+      "widgets_values": [
+        "example.png",
+        "image"
+      ]
+    },
+    {
+      "id": 3,
+      "type": "IntaglioBanknoteTheme",
+      "pos": [
+        20,
+        400
+      ],
+      "size": [
+        320,
+        330
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "theme",
+          "type": "BANKNOTE_THEME",
+          "links": [
+            2
+          ],
+          "slot_index": 0
+        }
+      ],
+      "title": "Banknote Theme & 5 Layouts",
+      "properties": {
+        "Node name for S&R": "IntaglioBanknoteTheme"
+      },
+      "widgets_values": [
+        "02_art_deco_1925",
+        "art_deco_1920s",
+        "from_preset",
+        "from_preset",
+        "ART00001",
+        "100",
+        "2027",
+        "COLLECTOR PRESS",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "id": 4,
+      "type": "IntaglioBanknoteComposer",
+      "pos": [
+        400,
+        60
+      ],
+      "size": [
+        380,
+        380
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 1
+        },
+        {
+          "name": "theme",
+          "type": "BANKNOTE_THEME",
+          "link": 2
+        }
+      ],
+      "outputs": [
+        {
+          "name": "note_serial_1",
+          "type": "IMAGE",
+          "links": [
+            3
+          ],
+          "slot_index": 0
+        },
+        {
+          "name": "note_serial_2",
+          "type": "IMAGE",
+          "links": null,
+          "slot_index": 1
+        },
+        {
+          "name": "walnut_desk_pair",
+          "type": "IMAGE",
+          "links": [
+            4
+          ],
+          "slot_index": 2
+        },
+        {
+          "name": "audit_1to1",
+          "type": "IMAGE",
+          "links": [
+            5
+          ],
+          "slot_index": 3
+        },
+        {
+          "name": "foil_mask",
+          "type": "IMAGE",
+          "links": null,
+          "slot_index": 4
+        },
+        {
+          "name": "emboss_heightmap",
+          "type": "IMAGE",
+          "links": null,
+          "slot_index": 5
+        }
+      ],
+      "title": "GPU Intaglio Banknote Composer",
+      "properties": {
+        "Node name for S&R": "IntaglioBanknoteComposer"
+      },
+      "widgets_values": [
+        "vertical",
+        "from_theme",
+        "auto",
+        "standard",
+        6.0,
+        true,
+        "",
+        201
+      ]
+    },
+    {
+      "id": 5,
+      "type": "SaveImage",
+      "pos": [
+        840,
+        20
+      ],
+      "size": [
+        320,
+        290
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 3
+        }
+      ],
+      "outputs": [],
+      "title": "Flat Banknote",
+      "properties": {},
+      "widgets_values": [
+        "banknote_flat"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "SaveImage",
+      "pos": [
+        840,
+        340
+      ],
+      "size": [
+        320,
+        290
+      ],
+      "flags": {},
+      "order": 5,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 4
+        }
+      ],
+      "outputs": [],
+      "title": "Walnut Twin-Serial Desk",
+      "properties": {},
+      "widgets_values": [
+        "banknote_desk"
+      ]
+    },
+    {
+      "id": 7,
+      "type": "SaveImage",
+      "pos": [
+        840,
+        660
+      ],
+      "size": [
+        320,
+        240
+      ],
+      "flags": {},
+      "order": 6,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 5
+        }
+      ],
+      "outputs": [],
+      "title": "1:1 Pixel Audit",
+      "properties": {},
+      "widgets_values": [
+        "banknote_audit"
+      ]
+    }
+  ],
+  "links": [
+    [
+      1,
+      2,
+      0,
+      4,
+      0,
+      "IMAGE"
+    ],
+    [
+      2,
+      3,
+      0,
+      4,
+      1,
+      "BANKNOTE_THEME"
+    ],
+    [
+      3,
+      4,
+      0,
+      5,
+      0,
+      "IMAGE"
+    ],
+    [
+      4,
+      4,
+      2,
+      6,
+      0,
+      "IMAGE"
+    ],
+    [
+      5,
+      4,
+      3,
+      7,
+      0,
+      "IMAGE"
+    ]
+  ],
+  "groups": [],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.72,
+      "offset": [
+        0,
+        180
+      ]
+    }
+  },
+  "version": 0.4
+}

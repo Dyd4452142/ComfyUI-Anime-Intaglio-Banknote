@@ -1,0 +1,112 @@
+{
+  "name": "art_deco_1925",
+  "guilloche_a": [
+    0.78,
+    0.56,
+    0.22
+  ],
+  "guilloche_b": [
+    0.22,
+    0.36,
+    0.48
+  ],
+  "foil_stops": [
+    [
+      0.0,
+      [
+        196,
+        146,
+        48
+      ]
+    ],
+    [
+      0.35,
+      [
+        132,
+        82,
+        26
+      ]
+    ],
+    [
+      0.7,
+      [
+        34,
+        52,
+        92
+      ]
+    ],
+    [
+      1.0,
+      [
+        198,
+        152,
+        62
+      ]
+    ]
+  ],
+  "foil_motifs": [
+    "sunburst",
+    "celestial_star"
+  ],
+  "foil_micro": "GILDED ART DECO RESERVE  ·  SERIES 1925  ·  NON-CIRCULATING",
+  "trim_colors": [
+    [
+      188,
+      140,
+      44
+    ],
+    [
+      224,
+      188,
+      96
+    ],
+    [
+      28,
+      42,
+      68
+    ]
+  ],
+  "trim_micro": "GRAND ART DECO COMMEMORATIVE EDITION  ·  NON-CIRCULATING ART PRINT",
+  "num_top_fill": [
+    164,
+    112,
+    26
+  ],
+  "num_top_out": [
+    26,
+    20,
+    14
+  ],
+  "num_bot_fill": [
+    146,
+    94,
+    24
+  ],
+  "num_bot_out": [
+    24,
+    18,
+    12
+  ],
+  "denomination": "100",
+  "year": "2027",
+  "title_1": "GRAND DECO",
+  "title_2": "GILDED OPERA · 1925",
+  "sub_v": "JAZZ AGE ARCHITECTURAL INTAGLIO EDITION",
+  "sub_h1": "GRAND HARBOR OPERA · ART DECO SECURITY EDITION",
+  "sub_h2": "NON-CIRCULATING COLLECTOR SOUVENIR NOTE",
+  "cjk_title": "鎏金裝飾藝術紀念券",
+  "cjk_title_v": "鎏金裝飾藝術紀念券",
+  "cjk_title_h": "鎏金裝飾藝術紀念券 · 黃金歌劇院",
+  "cjk_short": "鎏金藝術券",
+  "bot_en": "GILDED ART DECO · COLLECTOR EDITION",
+  "press": "DECO ART PRESS",
+  "seal_rgba": [
+    174,
+    132,
+    46,
+    210
+  ],
+  "seed_v": 1925,
+  "seed_h": 1926,
+  "desk_seed": 1925
+}

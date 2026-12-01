@@ -1,0 +1,112 @@
+{
+  "name": "zodiac_moon_chronicle",
+  "guilloche_a": [
+    0.76,
+    0.56,
+    0.24
+  ],
+  "guilloche_b": [
+    0.22,
+    0.44,
+    0.64
+  ],
+  "foil_stops": [
+    [
+      0.0,
+      [
+        178,
+        32,
+        48
+      ]
+    ],
+    [
+      0.34,
+      [
+        202,
+        152,
+        54
+      ]
+    ],
+    [
+      0.68,
+      [
+        26,
+        64,
+        128
+      ]
+    ],
+    [
+      1.0,
+      [
+        48,
+        36,
+        86
+      ]
+    ]
+  ],
+  "foil_motifs": [
+    "zodiac_moon",
+    "hex_knot"
+  ],
+  "foil_micro": "YIN-YANG ZODIAC RESERVE  ·  DUAL EDITION  ·  NON-CIRCULATING",
+  "trim_colors": [
+    [
+      174,
+      34,
+      46
+    ],
+    [
+      208,
+      158,
+      62
+    ],
+    [
+      24,
+      62,
+      118
+    ]
+  ],
+  "trim_micro": "ZODIAC MOONLIT SHRINE ART NOTE  ·  NON-CIRCULATING",
+  "num_top_fill": [
+    156,
+    26,
+    42
+  ],
+  "num_top_out": [
+    58,
+    12,
+    18
+  ],
+  "num_bot_fill": [
+    152,
+    102,
+    32
+  ],
+  "num_bot_out": [
+    56,
+    36,
+    12
+  ],
+  "denomination": "100",
+  "year": "2027",
+  "title_1": "ZODIAC CHRONICLE",
+  "title_2": "MOONLIT SHRINE RESERVE",
+  "sub_v": "DUAL EQUINOX ENGRAVING · NON-CIRCULATING",
+  "sub_h1": "MOONLIT TWELVE PAVILIONS · FESTIVAL LANTERN",
+  "sub_h2": "NON-CIRCULATING COLLECTOR SOUVENIR NOTE",
+  "cjk_title": "月宮星宿 · 雙生紀念券",
+  "cjk_title_v": "月宮星宿 · 雙生紀念券",
+  "cjk_title_h": "月宮星宿 · 陰陽燈會",
+  "cjk_short": "月宮星宿券",
+  "bot_en": "ZODIAC CHRONICLE · COLLECTOR ART PRINT",
+  "press": "CHRONICLE PRESS",
+  "seal_rgba": [
+    146,
+    98,
+    42,
+    210
+  ],
+  "seed_v": 91,
+  "seed_h": 92,
+  "desk_seed": 208
+}

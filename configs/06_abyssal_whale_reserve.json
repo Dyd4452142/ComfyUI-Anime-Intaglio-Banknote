@@ -1,0 +1,112 @@
+{
+  "name": "abyssal_whale_reserve",
+  "guilloche_a": [
+    0.16,
+    0.44,
+    0.68
+  ],
+  "guilloche_b": [
+    0.16,
+    0.56,
+    0.56
+  ],
+  "foil_stops": [
+    [
+      0.0,
+      [
+        14,
+        52,
+        124
+      ]
+    ],
+    [
+      0.36,
+      [
+        18,
+        108,
+        146
+      ]
+    ],
+    [
+      0.7,
+      [
+        26,
+        152,
+        148
+      ]
+    ],
+    [
+      1.0,
+      [
+        142,
+        178,
+        212
+      ]
+    ]
+  ],
+  "foil_motifs": [
+    "whale_fluke",
+    "compass"
+  ],
+  "foil_micro": "ABYSSAL OCEAN RESERVE  ·  MARITIME INTAGLIO  ·  NON-CIRCULATING",
+  "trim_colors": [
+    [
+      18,
+      62,
+      132
+    ],
+    [
+      44,
+      148,
+      162
+    ],
+    [
+      18,
+      92,
+      104
+    ]
+  ],
+  "trim_micro": "ABYSSAL MARITIME ART NOTE  ·  NON-CIRCULATING",
+  "num_top_fill": [
+    14,
+    56,
+    118
+  ],
+  "num_top_out": [
+    8,
+    24,
+    54
+  ],
+  "num_bot_fill": [
+    18,
+    104,
+    106
+  ],
+  "num_bot_out": [
+    10,
+    44,
+    48
+  ],
+  "denomination": "100",
+  "year": "2027",
+  "title_1": "ABYSSAL RESERVE",
+  "title_2": "DEEP OCEAN SOVEREIGN",
+  "sub_v": "MARITIME ENGRAVING · NON-CIRCULATING ART PRINT",
+  "sub_h1": "ABYSSAL LIGHTHOUSE · LEVIATHAN HORIZON",
+  "sub_h2": "NON-CIRCULATING COLLECTOR SOUVENIR NOTE",
+  "cjk_title": "深海鯨歌 · 遠洋紀念券",
+  "cjk_title_v": "深海鯨歌 · 遠洋紀念券",
+  "cjk_title_h": "深海鯨歌 · 滄溟燈塔",
+  "cjk_short": "深海鯨歌券",
+  "bot_en": "ABYSSAL RESERVE · COLLECTOR ART PRINT",
+  "press": "OCEANIC PRESS",
+  "seal_rgba": [
+    28,
+    104,
+    142,
+    208
+  ],
+  "seed_v": 61,
+  "seed_h": 62,
+  "desk_seed": 206
+}

@@ -1,0 +1,112 @@
+{
+  "name": "gothic_amber_salon",
+  "guilloche_a": [
+    0.68,
+    0.48,
+    0.24
+  ],
+  "guilloche_b": [
+    0.46,
+    0.24,
+    0.3
+  ],
+  "foil_stops": [
+    [
+      0.0,
+      [
+        152,
+        34,
+        48
+      ]
+    ],
+    [
+      0.34,
+      [
+        188,
+        136,
+        48
+      ]
+    ],
+    [
+      0.68,
+      [
+        96,
+        46,
+        98
+      ]
+    ],
+    [
+      1.0,
+      [
+        168,
+        114,
+        42
+      ]
+    ]
+  ],
+  "foil_motifs": [
+    "sunburst",
+    "knot"
+  ],
+  "foil_micro": "CATHEDRAL SALON RESERVE  ·  ROSE WINDOW INTAGLIO  ·  NON-CIRCULATING",
+  "trim_colors": [
+    [
+      148,
+      32,
+      46
+    ],
+    [
+      202,
+      152,
+      64
+    ],
+    [
+      74,
+      42,
+      78
+    ]
+  ],
+  "trim_micro": "GOTHIC CATHEDRAL COMMEMORATIVE EDITION  ·  NON-CIRCULATING",
+  "num_top_fill": [
+    146,
+    36,
+    44
+  ],
+  "num_top_out": [
+    52,
+    14,
+    18
+  ],
+  "num_bot_fill": [
+    148,
+    98,
+    28
+  ],
+  "num_bot_out": [
+    58,
+    38,
+    12
+  ],
+  "denomination": "100",
+  "year": "2027",
+  "title_1": "AMBER CATHEDRAL",
+  "title_2": "GRAND SALON RESERVE",
+  "sub_v": "ROSE WINDOW ARCH · NON-CIRCULATING ART PRINT",
+  "sub_h1": "GRAND CLASSICAL LIBRARY · ARISTOCRATIC EDITION",
+  "sub_h2": "NON-CIRCULATING COLLECTOR SOUVENIR NOTE",
+  "cjk_title": "琥珀聖殿 · 學院藏券",
+  "cjk_title_v": "琥珀聖殿 · 學院藏券",
+  "cjk_title_h": "琥珀聖殿 · 古典圖書館",
+  "cjk_short": "琥珀聖殿券",
+  "bot_en": "AMBER CATHEDRAL · COLLECTOR ART PRINT",
+  "press": "SALON PRESS",
+  "seal_rgba": [
+    156,
+    114,
+    46,
+    210
+  ],
+  "seed_v": 41,
+  "seed_h": 42,
+  "desk_seed": 204
+}
